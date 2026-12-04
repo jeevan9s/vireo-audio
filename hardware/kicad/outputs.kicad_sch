@@ -5,8 +5,9 @@
 	(uuid "9a23e61f-5c76-47f1-aedf-db3ec5e17dcd")
 	(paper "A4")
 	(title_block
-		(title "DAC Circuitry")
+		(title "Monitor & Headphone Outputs")
 		(company "Jeevan Sanchez")
+		(comment 1 "Vireo")
 	)
 	(lib_symbols)
 )

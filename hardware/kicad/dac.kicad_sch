@@ -8674,25 +8674,25 @@
 			(uuid "65f44727-bfaa-40ee-b346-af74e178373e")
 		)
 		(pin "4"
-			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f601")
+			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f602")
 		)
 		(pin "5"
 			(uuid "85878221-fb07-4f47-99a1-fdf444a52b32")
 		)
 		(pin "2"
-			(uuid "d7457a5a-3511-406d-85d7-518c74886f5a")
+			(uuid "d7457a5a-3511-406d-85d7-518c74886f5b")
 		)
 		(pin "1"
-			(uuid "3f0948b7-4ccd-45f5-bdd6-69175b67aa76")
+			(uuid "3f0948b7-4ccd-45f5-bdd6-69175b67aa77")
 		)
 		(pin "3"
-			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e5")
+			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e6")
 		)
 		(pin "7"
 			(uuid "6f1a06f0-5639-4fb1-9669-d3e2973b2903")
 		)
 		(pin "8"
-			(uuid "fb894d94-ebf4-4105-b958-b20f968a7016")
+			(uuid "fb894d94-ebf4-4105-b958-b20f968a7017")
 		)
 		(instances
 			(project "vireo-lite"
@@ -8771,7 +8771,7 @@
 			(uuid "209c348e-dc2a-4297-9244-66c0efb715dd")
 		)
 		(pin "4"
-			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f602")
+			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f603")
 		)
 		(pin "5"
 			(uuid "ba055db2-9606-4e5b-afff-8b9548412606")
@@ -8789,7 +8789,7 @@
 			(uuid "f44e0511-8778-4aa3-af96-735596f27d34")
 		)
 		(pin "8"
-			(uuid "fb894d94-ebf4-4105-b958-b20f968a7017")
+			(uuid "fb894d94-ebf4-4105-b958-b20f968a7018")
 		)
 		(instances
 			(project "vireo-lite"
@@ -10145,13 +10145,13 @@
 			)
 		)
 		(pin "6"
-			(uuid "65f44727-bfaa-40ee-b346-af74e178373e")
+			(uuid "65f44727-bfaa-40ee-b346-af74e178373f")
 		)
 		(pin "4"
 			(uuid "138cbd43-609d-4c9c-bcff-c6dd7a82da48")
 		)
 		(pin "5"
-			(uuid "85878221-fb07-4f47-99a1-fdf444a52b32")
+			(uuid "85878221-fb07-4f47-99a1-fdf444a52b33")
 		)
 		(pin "2"
 			(uuid "d7457a5a-3511-406d-85d7-518c74886f5c")
@@ -10163,7 +10163,7 @@
 			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e7")
 		)
 		(pin "7"
-			(uuid "6f1a06f0-5639-4fb1-9669-d3e2973b2903")
+			(uuid "6f1a06f0-5639-4fb1-9669-d3e2973b2904")
 		)
 		(pin "8"
 			(uuid "20dcd997-a3d0-4b73-aea5-1e2583ff17c9")
@@ -10324,25 +10324,25 @@
 			(uuid "c54c9233-93e3-48ee-ab47-f1b08fca0733")
 		)
 		(pin "4"
-			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f601")
+			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f604")
 		)
 		(pin "5"
 			(uuid "42d53b69-f1fc-4b76-b48e-d93fc8351c0c")
 		)
 		(pin "2"
-			(uuid "d7457a5a-3511-406d-85d7-518c74886f5a")
+			(uuid "d7457a5a-3511-406d-85d7-518c74886f5d")
 		)
 		(pin "1"
-			(uuid "3f0948b7-4ccd-45f5-bdd6-69175b67aa76")
+			(uuid "3f0948b7-4ccd-45f5-bdd6-69175b67aa79")
 		)
 		(pin "3"
-			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e5")
+			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e8")
 		)
 		(pin "7"
 			(uuid "88d6165b-f28b-46b4-aa57-11e378eb435f")
 		)
 		(pin "8"
-			(uuid "fb894d94-ebf4-4105-b958-b20f968a7016")
+			(uuid "fb894d94-ebf4-4105-b958-b20f968a7019")
 		)
 		(instances
 			(project "vireo-lite"
@@ -10419,28 +10419,28 @@
 			)
 		)
 		(pin "6"
-			(uuid "209c348e-dc2a-4297-9244-66c0efb715dc")
+			(uuid "209c348e-dc2a-4297-9244-66c0efb715de")
 		)
 		(pin "4"
-			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f601")
+			(uuid "e6ceb27b-3381-44b1-b031-b7980f69f605")
 		)
 		(pin "5"
-			(uuid "ba055db2-9606-4e5b-afff-8b9548412605")
+			(uuid "ba055db2-9606-4e5b-afff-8b9548412607")
 		)
 		(pin "2"
-			(uuid "d7457a5a-3511-406d-85d7-518c74886f5a")
+			(uuid "d7457a5a-3511-406d-85d7-518c74886f5e")
 		)
 		(pin "1"
-			(uuid "3f0948b7-4ccd-45f5-bdd6-69175b67aa76")
+			(uuid "3f0948b7-4ccd-45f5-bdd6-69175b67aa7a")
 		)
 		(pin "3"
-			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e5")
+			(uuid "6efa5f3d-af56-4477-b1ed-cf6d6d8be1e9")
 		)
 		(pin "7"
-			(uuid "f44e0511-8778-4aa3-af96-735596f27d33")
+			(uuid "f44e0511-8778-4aa3-af96-735596f27d35")
 		)
 		(pin "8"
-			(uuid "fb894d94-ebf4-4105-b958-b20f968a7016")
+			(uuid "fb894d94-ebf4-4105-b958-b20f968a701a")
 		)
 		(instances
 			(project "vireo-lite"
