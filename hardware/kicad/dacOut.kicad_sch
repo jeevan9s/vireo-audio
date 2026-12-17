@@ -3868,7 +3868,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 254 173.482 90)
 			(hide yes)
 			(show_name no)
@@ -3949,7 +3949,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 169.2148 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4028,7 +4028,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 266.7 164.1348 0)
 			(hide yes)
 			(show_name no)
@@ -4283,7 +4283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 50.4952 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4598,7 +4598,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal"
 			(at 332.74 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -4764,7 +4764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 63.1952 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -5001,7 +5001,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 264.16 121.412 90)
 			(hide yes)
 			(show_name no)
@@ -5083,7 +5083,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HCD2_Horizontal"
 			(at 332.74 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5391,7 +5391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 44.1452 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5470,7 +5470,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm"
 			(at 111.76 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5546,7 +5546,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 264.16 117.348 90)
 			(hide yes)
 			(show_name no)
@@ -5708,7 +5708,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 185.7248 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5789,7 +5789,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 107.6452 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -5871,7 +5871,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 274.828 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -6031,7 +6031,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 273.558 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -6110,7 +6110,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 107.95 149.098 90)
 			(hide yes)
 			(show_name no)
@@ -6180,7 +6180,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "2.2k"
 			(at 73.66 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6191,7 +6191,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 78.232 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -6270,7 +6270,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 262.89 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -6433,7 +6433,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+		(property "Footprint" "Jack_6.35mm_Neutrik_NMJ6HCD2_Horizonta"
 			(at 331.47 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6515,7 +6515,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 262.89 146.812 90)
 			(hide yes)
 			(show_name no)
@@ -6597,7 +6597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 274.0152 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6745,7 +6745,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "2.2k"
 			(at 82.55 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6756,7 +6756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 87.122 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -6838,7 +6838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 272.7452 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6917,7 +6917,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 254 163.322 90)
 			(hide yes)
 			(show_name no)
@@ -7154,7 +7154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10"
 			(at 266.7 174.2948 0)
 			(hide yes)
 			(show_name no)
@@ -7236,7 +7236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 155.9052 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7318,7 +7318,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TAD5212IRGER"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 56.8452 132.08 0)
 			(hide yes)
 			(show_name no)

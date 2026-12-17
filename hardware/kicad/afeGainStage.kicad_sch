@@ -1915,7 +1915,7 @@
 	)
 	(text "XLR/Mic levels are low (-60 dBu to -30dBu) and have low impedances(~150 to 600 ohms)\ntherefore, their gain stages require the highest amount of preamp. (+30dB to +60dB of gain)\nnoise within the preamp circuit will also be amplified, low self-noise is critical\n\nTS (Instrument) levels are moderate, (-30dbU to -10dbU) and have high impedance (Hi-Z, ~1Mohm)\ntherefore, their gain stages require moderate preamp. (+10dB to +30dB of gain)\ntransients are a concern, as well as EMI/RFI pickup over longer cable distances\n\nTS (Line) levels are high, (-10dbV / ~-7.78dBu), and have medium impedances (10k to 40k). \ntherefore, their gain stages require little to no preamp."
 		(exclude_from_sim no)
-		(at 22.098 27.432 0)
+		(at 22.86 35.052 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -3526,7 +3526,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 73.66 89.408 90)
 			(hide yes)
 			(show_name no)
@@ -3607,7 +3607,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 76.2 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -3922,7 +3922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 58.1152 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4003,7 +4003,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 114.3 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -4084,7 +4084,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.5752 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4243,7 +4243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 232.41 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -4402,7 +4402,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.38 109.5248 0)
 			(hide yes)
 			(show_name no)
@@ -4483,7 +4483,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 200.66 109.5248 0)
 			(hide yes)
 			(show_name no)
@@ -4564,7 +4564,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 238.76 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -4643,7 +4643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 68.58 121.6152 0)
 			(hide yes)
 			(show_name no)
@@ -4724,7 +4724,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 167.3352 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4882,7 +4882,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 243.84 119.6848 0)
 			(hide yes)
 			(show_name no)
@@ -4961,7 +4961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 198.12 89.408 90)
 			(hide yes)
 			(show_name no)
@@ -5042,7 +5042,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 246.38 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -5200,7 +5200,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 200.66 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -5281,7 +5281,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_QFP:LQFP-100_14x14mm_P0.5mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 121.92 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -5362,7 +5362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 228.2952 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5443,7 +5443,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 103.8352 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5683,7 +5683,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 232.41 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5764,7 +5764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 42.8752 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6000,7 +6000,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 193.04 121.6152 0)
 			(hide yes)
 			(show_name no)
@@ -6082,7 +6082,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 107.95 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6477,7 +6477,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 172.4152 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6559,7 +6559,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 107.95 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6715,7 +6715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 119.38 119.6848 0)
 			(hide yes)
 			(show_name no)
@@ -6874,7 +6874,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.38 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -6955,7 +6955,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 47.9552 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7036,7 +7036,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 76.2 109.5248 0)
 			(hide yes)
 			(show_name no)
@@ -7117,7 +7117,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 243.84 109.5248 0)
 			(hide yes)
 			(show_name no)
@@ -7275,7 +7275,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65_ThermalVias"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 243.84 114.6048 0)
 			(hide yes)
 			(show_name no)
