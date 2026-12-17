@@ -4478,7 +4478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "044409e9-83c2-4f23-a5f4-efd7a63765ef")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR046"
 			(at 340.36 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -4538,7 +4538,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR047")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -4556,7 +4556,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "096e37e6-b1d5-4eed-be99-909378f80281")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR035"
 			(at 303.53 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -4617,7 +4617,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR036")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -4635,7 +4635,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b7f9ec0-d130-4a73-831d-8dca4f59b8e9")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR027"
 			(at 262.89 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4695,7 +4695,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR028")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -4795,7 +4795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12ffa8b0-19b1-41c0-b938-5cf22d6c7b3c")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR033"
 			(at 302.26 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4856,7 +4856,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR034")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -5113,7 +5113,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "212d1452-6768-4917-b288-5eba130847fe")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 115.57 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5174,7 +5174,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -5452,7 +5452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c3907eb-ee47-4d58-a9e8-78dce59e20d8")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR024"
 			(at 185.42 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5513,7 +5513,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR025")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6127,7 +6127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53ca4066-40cf-480f-a7c1-1cc8fad9dd93")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR038"
 			(at 308.61 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6187,7 +6187,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR039")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -6291,7 +6291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56b79a59-1bde-461b-89b7-ede2bef7dfdd")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR025"
 			(at 214.63 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6352,7 +6352,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR026")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -6951,7 +6951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "77d47964-6cae-4787-9de0-ae6228670768")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR037"
 			(at 308.61 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7011,7 +7011,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR038")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -7029,7 +7029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78fd45e0-c60d-4873-9e0e-82c06457d8fa")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR040"
 			(at 332.74 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7089,7 +7089,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR041")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -7193,7 +7193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7dc787c6-0cf3-4423-b337-d7709f30e16f")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR036"
 			(at 299.72 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -7254,7 +7254,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR037")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -7272,7 +7272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ec6f730-7ea3-4a9c-bfe3-cac2b041aecd")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR013"
 			(at 55.88 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7332,7 +7332,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR014")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7839,7 +7839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d5fe5a2-b68c-461b-af5c-c5dd276a1b03")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR044"
 			(at 334.01 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -7900,7 +7900,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR045")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -8007,7 +8007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "90d4b900-1cb6-401d-8aa7-c8d16a47e38d")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR018"
 			(at 115.57 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8068,7 +8068,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -8085,7 +8085,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94c894a3-3e0e-4ec5-ac30-d5be2341a0ef")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR026"
 			(at 214.63 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8146,7 +8146,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR027")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -8243,7 +8243,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97198df6-2c74-449c-a55c-67d68f183e3e")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR039"
 			(at 331.47 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -8303,7 +8303,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR040")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -8403,7 +8403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ef319ce-79a4-4c9b-8ff5-ba06848ede89")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 154.94 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8463,7 +8463,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -8481,7 +8481,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a20afd1c-a5c8-4d70-a2b5-4f9ba2fdde5a")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR022"
 			(at 170.18 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8541,7 +8541,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR023")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8559,7 +8559,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a65831aa-308e-408e-8b9b-5aa3f07be658")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR023"
 			(at 170.18 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -8619,7 +8619,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR024")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -8817,7 +8817,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adc6d8ec-e6b3-48c9-9646-50ae2e120d13")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR034"
 			(at 302.26 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -8878,7 +8878,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR035")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -8896,7 +8896,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3d4d367-fc35-4466-a4e2-a9b7fb807635")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR016"
 			(at 71.12 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8956,7 +8956,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR017")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -9462,7 +9462,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7aba708-578e-4a10-9b7b-9a66487d727d")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 288.29 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9522,7 +9522,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9800,7 +9800,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1fc2b7a-f6a0-492f-a280-d884bda9afb3")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR014"
 			(at 55.88 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -9860,7 +9860,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR015")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -9971,7 +9971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3458bf2-5ebb-4359-9b66-90f18727307c")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR030"
 			(at 288.29 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10031,7 +10031,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR031")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -10049,7 +10049,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5b2d23c-705f-4ddd-9ed6-3d17cd0e1fe2")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR045"
 			(at 339.09 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10109,7 +10109,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR046")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -10127,7 +10127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6260869-a8dc-4284-aacf-3a025799b5e4")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR041"
 			(at 332.74 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10188,7 +10188,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR042")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -10205,7 +10205,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d840e73f-2fdc-47ef-abef-0730cf9bc278")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 86.36 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -10266,7 +10266,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -10284,7 +10284,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da908439-8f1e-40c7-ae84-2379014c91ef")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR015"
 			(at 71.12 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10344,7 +10344,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR016")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -10543,7 +10543,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e332db7d-6fd2-44e5-90f0-9b2b71bd2e9e")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR032"
 			(at 289.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10603,7 +10603,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR033")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -10621,7 +10621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "efd40244-1187-45db-81a5-cfac9e1ca29d")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 264.16 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -10681,7 +10681,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR029")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -10699,7 +10699,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0c407da-8e19-4997-82a5-30db2e75e015")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR042"
 			(at 332.74 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10760,7 +10760,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR043")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -10778,7 +10778,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f18e2756-e313-44ba-9b18-d48ab6f7b943")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR020"
 			(at 154.94 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10838,7 +10838,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR021")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -11016,7 +11016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc328cd4-8541-413c-84ac-0dd5a9092467")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR031"
 			(at 289.56 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11076,7 +11076,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR032")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -11094,7 +11094,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd7860da-756a-4fe5-a458-6f3d45aaab58")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR043"
 			(at 334.01 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -11155,7 +11155,7 @@
 		(instances
 			(project "vireo-lite"
 				(path "/61005c45-a979-4676-8d6b-817cd7f4616a/1beed159-1587-4a68-8213-06287a1dd2c9"
-					(reference "#PWR044")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)

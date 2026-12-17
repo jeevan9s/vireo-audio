@@ -7,4 +7,5 @@
 	(lib (name "2N7002DW") (type "KiCad") (uri "${KIPRJMOD}/symbols/2N7002DW.kicad_sym") (options "") (descr ""))
 	(lib (name "PCM4202DB") (type "KiCad") (uri "${KIPRJMOD}/symbols/PCM4202DB.kicad_sym") (options "") (descr ""))
 	(lib (name "TPA6120A2DWP") (type "KiCad") (uri "${KIPRJMOD}/symbols/TPA6120A2DWP.kicad_sym") (options "") (descr ""))
+	(lib (name "TAD5212IRGER") (type "KiCad") (uri "${KIPRJMOD}/symbols/TAD5212IRGER.kicad_sym") (options "") (descr ""))
 )
