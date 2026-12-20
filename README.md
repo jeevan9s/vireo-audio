@@ -28,7 +28,7 @@ Audio interface for recording and live monitoring.
 
 </details>
 
-I built Vireo because I wanted to design my own studio audio interface for recording mics and instruments. 
+I built Vireo because I wanted to design my own audio interface for recording mics and instruments. 
 
 <table>
   <tr>
@@ -40,16 +40,20 @@ I built Vireo because I wanted to design my own studio audio interface for recor
 
 ## Overview
 
-{{high-level summary of the project and why it matters}}
+In general, I am inclined to build systems that I can use, and further to ones that reflect my interests. 
 
-{{how the project started, key iterations or lessons learned, and where it stands now}}
+Music is essential to me, and building equipment that bridge sound and eleectronics felt like a natural direction.
+I wanted to design a piece of studio hardware from the ground up and see audio at a lower level rather than rely on a commercial box. 
+
+Vireo is a desktop USB audio interface handling up to two channels of mic and instrument inputs, supporting studio monitor and headphone outputs, and a dedicated control deck for live metering and adjustments. 
+The design is based on a STM32H7, interfacing with programmable gain stages and a discrete codec architecture. 
 
 ## Features
 
-- {{key feature 1}}
-- {{key feature 2}}
-- {{key feature 3}}
-- {{key feature 4}}
+- Dual balanced XLR/TS inputs with custom AFE chains, automatic source detection, Hi-Z switching, and soft-start +48V phantom power.
+- STM32H7-driven audio pipeline with programmable gain, ADC/DAC conversion, and low-latency USB streaming over SAI/I²S.  
+- Balanced studio monitor and headphone jack outputs.
+- Modular control deck with custom OLED and rotary encoder circuitry.
 
 ## Implementation
 
@@ -76,10 +80,10 @@ For firmware, I'm using the `STM32 HAL`.
 ### Power 
 
 ## Hardware
+- documentation coming soon
 
 ## Firmware
 - documentation will follow development
 
 ---
-*Jeevan Sanchez, 2026
-*
+*Jeevan Sanchez, 2026*
