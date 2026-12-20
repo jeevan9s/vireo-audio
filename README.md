@@ -1,4 +1,4 @@
-# vireo
+# Vireo
 
 Audio interface for recording and live monitoring. 
 
