@@ -81,5 +81,4 @@ For firmware, I'm using the `STM32 HAL`.
 - documentation will follow development
 
 ---
-*Jeevan Sanchez, 2026
-*
+*Jeevan Sanchez, 2026*
