@@ -17,12 +17,12 @@ Audio interface for recording and live monitoring.
   - [Features](#features)
   - [Implementation](#implementation)
   - [Architecture](#architecture)
-    - [Analog Frontends](#analog-frontends)
-    - [Automatic Input Selection](#automatic-input-selection)
-    - [Amplification](#amplification)
-    - [Digital Audio \& MCU Interfacing](#digital-audio--mcu-interfacing)
-    - [User Interface Deck](#user-interface-deck)
     - [Power](#power)
+    - [Analog Frontends](#analog-frontends)
+    - [Source Selection](#source-selection)
+    - [Gain Stage](#gain-stage)
+    - [Digital Audio](#digital-audio)
+    - [User Interface Deck](#user-interface-deck)
   - [Hardware](#hardware)
   - [Firmware](#firmware)
 
@@ -64,20 +64,48 @@ For firmware, I'm using the `STM32 HAL`.
 ## Architecture
 
 <p align="center">
-  <img src="/media/images/{{architecture.png}}" width="850">
+  <img src="/media/vireo-arc.png" width="850">
 </p>
 
-### Analog Frontends 
+Vireo follows a sequential architecture with several split and shared paths. 
 
-### Automatic Input Selection
+This structure is described by the different stages of the overall process, such as signal treatment and protection, programmable gain, and the ADC/DAC phases. Other components like user interaction (deck board) are treated as external forces that provide control indirectly. 
 
-### Amplification
+### Power 
 
-### Digital Audio & MCU Interfacing 
+<p align="center">
+  <img src="/media/power-arc.png" width="850">
+</p>
+
+### Analog Frontends
+
+<p align="center">
+  <img src="/media/inputAFE-arc.png" width="850">
+</p>
+
+### Source Selection
+
+<p align="center">
+  <img src="/media/source-detect-arc.png" width="850">
+</p>
+
+### Gain Stage
+
+<p align="center">
+  <img src="/media/gain-arc.png" width="850">
+</p>
+
+### Digital Audio 
+
+<p align="center">
+  <img src="/media/digi-audio-arc.png" width="850">
+</p>
 
 ### User Interface Deck
 
-### Power 
+<p align="center">
+  <img src="/media/deck-arc.png" width="850">
+</p>
 
 ## Hardware
 - documentation coming soon
