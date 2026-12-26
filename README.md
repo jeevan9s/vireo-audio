@@ -80,31 +80,31 @@ This structure is described by the different stages of the overall process, such
 ### Analog Frontends
 
 <p align="center">
-  <img src="/media/inputAFE-arc.png" width="850">
+  <img src="/media/inputAFE-arc.png" width="500">
 </p>
 
 ### Source Selection
 
 <p align="center">
-  <img src="/media/source-detect-arc.png" width="850">
+  <img src="/media/source-detect-arc.png" width="500">
 </p>
 
 ### Gain Stage
 
 <p align="center">
-  <img src="/media/gain-arc.png" width="850">
+  <img src="/media/gain-arc.png" width="500">
 </p>
 
 ### Digital Audio 
 
 <p align="center">
-  <img src="/media/digi-audio-arc.png" width="850">
+  <img src="/media/digi-audio-arc.png" width="500">
 </p>
 
 ### User Interface Deck
 
 <p align="center">
-  <img src="/media/deck-arc.png" width="850">
+  <img src="/media/deck-arc.png" width="500">
 </p>
 
 ## Hardware
