@@ -104,7 +104,7 @@ This structure is described by the different stages of the overall process, such
 ### User Interface Deck
 
 <p align="center">
-  <img src="/media/deck-arc.png" width="500">
+  <img src="/media/deck-arc.png" width="350">
 </p>
 
 ## Hardware
